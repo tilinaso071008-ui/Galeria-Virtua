@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>4. Barco a Vapor (1807)</title>
+
+<style>
+  body {
+    margin: 0;
+    background: linear-gradient(120deg, #06101f, #02040a, #0a1d33);
+    background-size: 300% 300%;
+    animation: bgMove 12s ease infinite;
+    font-family: 'Poppins', sans-serif;
+    color: #d7eaff;
+  }
+
+  @keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(10, 20, 40, 0.35);
+    border: 1px solid rgba(80, 150, 255, 0.3);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(70, 140, 255, 0.3);
+    animation: fadeIn 1.6s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2.4rem;
+    color: #4da6ff;
+    margin-bottom: 15px;
+  }
+
+  h2 {
+    color: #82c4ff;
+    margin-top: 25px;
+  }
+
+  img {
+    width: 90%;
+    display: block;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(70, 140, 255, 0.4);
+    transition: 0.3s ease;
+  }
+
+  img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 40px rgba(100, 170, 255, 0.6);
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+
+  audio {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .regresar {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 20px;
+    color: #4da6ff;
+    border: 2px solid #4da6ff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .regresar:hover {
+    background: #4da6ff;
+    color: #001020;
+    box-shadow: 0 0 15px #4da6ff;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="contenedor">
+
+  <h1>4. Barco a Vapor – Robert Fulton (1807)</h1>
+
+  <img src="barco.jpeg" alt="Barco a Vapor">
+
+  <h2>Fecha</h2>
+  <p><strong>1807</strong></p>
+
+  <h2>Explicación</h2>
+  <p>
+    El barco a vapor de Robert Fulton fue una revolución en el transporte marítimo.
+    Antes, los barcos dependían del viento o remos, lo que hacía los viajes lentos,
+    peligrosos e impredecibles. Con la máquina de vapor instalada en un barco,
+    la navegación dejó de ser un juego de suerte y pasó a ser un sistema confiable.
+  </p>
+
+  <p>
+    Su barco, el *Clermont*, fue el primero en demostrar que el vapor podía mover
+    embarcaciones de forma constante durante largas distancias. Gracias a esto,
+    surgieron rutas comerciales más rápidas, transporte masivo de mercancías
+    y un nuevo impulso para la economía mundial.
+  </p>
+
+  <p>
+    El barco a vapor también permitió conectar ciudades, reducir tiempos de viaje,
+    impulsar turismo y sentar las bases de los barcos modernos, incluyendo los
+    gigantes transatlánticos y posteriormente los buques industriales.
+  </p>
+
+  <h2>Audio del Alumno</h2>
+  <audio controls>
+    <source src="audios/barco_vapor.mp3" type="audio/mp3">
+  </audio>
+
+  <a class="regresar" href="galeria.html">← Regresar a la galería</a>
+
+</div>
+
+</body>
+</html>

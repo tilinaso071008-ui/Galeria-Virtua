@@ -1,0 +1,100 @@
+<!-- Portada del Proyecto: Galería Virtual de la Revolución Industrial -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portada | Galería Virtual</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+      background: radial-gradient(circle, #111 0%, #000 100%);
+      color: #fff;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 3rem;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      animation: fadeIn 2s ease;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-top: 10px;
+      color: #ccc;
+      animation: fadeIn 2.5s ease;
+    }
+
+    .linea {
+      width: 60%;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, #0f0, transparent);
+      margin: 25px 0;
+      animation: glow 3s infinite;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin: 5px 0;
+      animation: fadeIn 3s ease;
+    }
+
+    a {
+      margin-top: 40px;
+      padding: 12px 25px;
+      background: #0a0;
+      border-radius: 8px;
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+      letter-spacing: 1px;
+      transition: .3s;
+      animation: fadeIn 3.5s ease;
+    }
+
+    a:hover {
+      background: #0f0;
+      color: #000;
+      transform: scale(1.08);
+      box-shadow: 0 0 10px #0f0;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px);} 
+      to { opacity: 1; transform: translateY(0);} 
+    }
+
+    @keyframes glow {
+      0% { box-shadow: 0 0 5px #0f0; }
+      50% { box-shadow: 0 0 15px #0f0; }
+      100% { box-shadow: 0 0 5px #0f0; }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Galería Virtual Interactiva</h1>
+  <h2>La Ciencia y Tecnología en la Revolución Industrial</h2>
+
+  <div class="linea"></div>
+
+  <p><strong>Materia:</strong> La Energia En Los Procesos De Las Vida Diaria </p>
+  <p><strong>Alumno:</strong> Flores Alavez Luis Mario </p>
+  <p><strong>Profesor:</strong> Galicia Mendez Paul</p>
+  <p><strong>Año:</strong> 2025</p>
+  <p><strong>Grupo Y Turno:</strong> 303 M</p>
+
+  <a href="galeria.html">Entrar a la Galería</a>
+
+</body>
+</html>

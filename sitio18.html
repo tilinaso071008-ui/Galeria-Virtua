@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>18. Urbanización Industrial</title>
+
+<style>
+  body {
+    margin: 0;
+    background: linear-gradient(160deg, #020a16, #001321, #052a40);
+    background-size: 300% 300%;
+    animation: bgMove 12s ease infinite;
+    font-family: 'Poppins', sans-serif;
+    color: #e7f3ff;
+  }
+
+  @keyframes bgMove {
+    0% { background-position: 0% 55%; }
+    50% { background-position: 100% 45%; }
+    100% { background-position: 0% 55%; }
+  }
+
+  .contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(10, 28, 55, 0.45);
+    border: 1px solid rgba(90, 170, 255, 0.38);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 32px rgba(120, 190, 255, 0.32);
+    animation: fadeIn 1.3s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2.7rem;
+    color: #63c5ff;
+  }
+
+  img {
+    width: 90%;
+    display: block;
+    margin: 28px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 35px rgba(150, 210, 255, 0.55);
+    transition: 0.3s ease;
+  }
+
+  img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 48px rgba(170, 225, 255, 0.78);
+  }
+
+  h2 {
+    color: #9fd9ff;
+    margin-top: 25px;
+  }
+
+  p {
+    font-size: 1.15rem;
+    line-height: 1.75;
+  }
+
+  audio {
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  .regresar {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 12px 23px;
+    color: #63c5ff;
+    border: 2px solid #63c5ff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+  }
+
+  .regresar:hover {
+    background: #63c5ff;
+    color: #00101c;
+    box-shadow: 0 0 18px #63c5ff;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="contenedor">
+
+  <h1>18. Urbanización Industrial</h1>
+
+  <img src="industrial.jpeg" alt="Ciudades industriales durante la Revolución Industrial">
+
+  <h2>Fecha</h2>
+  <p><strong>1750–1900</strong> — Periodo en el que millones de personas migraron a las ciudades impulsadas por las nuevas fábricas.</p>
+
+  <h2>Explicación</h2>
+  <p>
+    La urbanización industrial fue el proceso mediante el cual las ciudades crecieron explosivamente debido 
+    a la llegada masiva de trabajadores que buscaban empleo en las fábricas. 
+    Lo que antes eran pequeñas aldeas se transformaron en enormes centros urbanos llenos de actividad, humo, maquinaria y personas.
+  </p>
+
+  <p>
+    Este crecimiento acelerado provocó cambios notables:
+    <br>• Construcción de barrios obreros junto a las fábricas  
+    <br>• Calles llenas de comercio, transporte y talleres  
+    <br>• Contaminación ambiental por carbón y desechos industriales  
+    <br>• Viviendas improvisadas, muchas veces insalubres  
+    <br>• Falta de drenaje, agua potable y servicios públicos  
+  </p>
+
+  <p>
+    Aun con los problemas, las ciudades se convirtieron en centros de innovación científica, económica y cultural. 
+    Aparecieron nuevos inventos, escuelas, hospitales y sistemas de transporte urbano que transformaron completamente la forma de vivir.
+  </p>
+
+  <p>
+    Gracias a la urbanización industrial surgió la “vida moderna”:  
+    • trabajo asalariado,  
+    • transporte público,  
+    • iluminación urbana,  
+    • y una sociedad mucho más conectada.
+  </p>
+
+  <h2>Audio del Alumno</h2>
+  <audio controls>
+    <source src="audios/urbanizacion.mp3" type="audio/mp3">
+  </audio>
+
+  <a class="regresar" href="galeria.html">← Regresar a la galería</a>
+
+</div>
+
+</body>
+</html>

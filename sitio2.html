@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2. Telar Mecánico (1785)</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(120deg, #060b18, #02040a, #0a1d33);
+    background-size: 300% 300%;
+    animation: bgMove 12s ease infinite;
+    font-family: 'Poppins', sans-serif;
+    color: #d7eaff;
+  }
+
+  @keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .contenedor {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+    background: rgba(10, 20, 40, 0.35);
+    border: 1px solid rgba(80, 150, 255, 0.3);
+    border-radius: 15px;
+    margin-top: 40px;
+    box-shadow: 0 0 25px rgba(70, 140, 255, 0.3);
+    animation: fadeIn 1.6s ease-in-out;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    text-align: center;
+    color: #4da6ff;
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    color: #82c4ff;
+    margin-top: 25px;
+  }
+
+  img {
+    width: 90%;
+    border-radius: 15px;
+    display: block;
+    margin: 20px auto;
+    box-shadow: 0 0 25px rgba(70, 140, 255, 0.4);
+    transition: 0.3s;
+  }
+
+  img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 40px rgba(100, 170, 255, 0.6);
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+
+  audio {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .regresar {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 20px;
+    color: #4da6ff;
+    border: 2px solid #4da6ff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .regresar:hover {
+    background: #4da6ff;
+    color: #001020;
+    box-shadow: 0 0 15px #4da6ff;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="contenedor">
+
+  <h1>2. Telar Mecánico – Edmund Cartwright (1785)</h1>
+
+  <img src="mecanico.jpeg" alt="Telar Mecánico">
+
+  <h2>Fecha</h2>
+  <p><strong>1785</strong></p>
+
+  <h2>Explicación</h2>
+  <p>
+    El telar mecánico fue una de las máquinas que más transformó la industria textil.
+    Por primera vez, el tejido de hilos dejó de ser totalmente manual y pasó a funcionar
+    mediante energía mecánica. Esto permitió producir telas más rápido, más barato y en
+    cantidades nunca antes vistas.
+  </p>
+
+  <p>
+    Esta máquina marcó el inicio de las grandes fábricas textiles y eliminó buena parte
+    del trabajo artesanal tradicional. Aunque aumentó la producción, también generó
+    protestas de trabajadores que veían amenazados sus oficios, dando origen a movimientos
+    como el ludismo.
+  </p>
+
+  <h2>Audio del Alumno</h2>
+  <audio controls>
+    <source src="audios/telar_mecanico.mp3" type="audio/mp3">
+  </audio>
+
+  <a class="regresar" href="galeria.html">← Regresar a la galería</a>
+
+</div>
+
+</body>
+</html>

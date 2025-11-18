@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>11. Motor de Combustión</title>
+
+<style>
+  body {
+    margin: 0;
+    background: linear-gradient(130deg, #031224, #00182f, #022b50);
+    background-size: 300% 300%;
+    animation: moverFondo 12s ease infinite;
+    font-family: 'Poppins', sans-serif;
+    color: #d9ecff;
+  }
+
+  @keyframes moverFondo {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(8, 20, 40, 0.38);
+    border: 1px solid rgba(80, 150, 255, 0.35);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 30px rgba(70, 140, 255, 0.35);
+    animation: fadeIn 1.3s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #52b4ff;
+    margin-bottom: 15px;
+  }
+
+  h2 {
+    color: #8acbff;
+    margin-top: 25px;
+    font-size: 1.4rem;
+  }
+
+  img {
+    width: 90%;
+    display: block;
+    margin: 25px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(100, 170, 255, 0.45);
+    transition: 0.3s ease;
+  }
+
+  img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 45px rgba(120, 180, 255, 0.65);
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+
+  audio {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .regresar {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 22px;
+    color: #52b4ff;
+    border: 2px solid #52b4ff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .regresar:hover {
+    background: #52b4ff;
+    color: #001020;
+    box-shadow: 0 0 18px #52b4ff;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="contenedor">
+
+  <h1>11. Motor de Combustión</h1>
+
+  <img src="combustion.jpeg" alt="Motor de combustión interna de la Revolución Industrial">
+
+  <h2>Fecha</h2>
+  <p><strong>1876</strong> — creación del motor de combustión interna de Nikolaus Otto</p>
+
+  <h2>Explicación</h2>
+  <p>
+    El motor de combustión interna marcó el inicio de una nueva era de movilidad. Mientras que 
+    las máquinas de vapor eran gigantes pesados y lentos, el motor de combustión podía ser 
+    compacto, poderoso y eficiente. Transformó el mundo al permitir la creación de automóviles, 
+    motocicletas, aviones tempranos y maquinaria industrial ligera.
+  </p>
+
+  <p>
+    En 1876, <strong>Nikolaus Otto</strong> desarrolló el primer motor de cuatro tiempos, conocido 
+    como el “Ciclo Otto”. Este sistema hace que el motor inhale aire y combustible, lo comprima, lo 
+    encienda con una chispa y expulse los gases para generar movimiento continuo.
+  </p>
+
+  <p>
+    Gracias a este avance se abrió el camino para inventores como Daimler, Benz y Diesel.  
+    El motor de combustión se volvió el corazón del transporte moderno durante más de un siglo y 
+    permitió que las ciudades crecieran, que la movilidad fuera masiva y que la industria se 
+    acelerara como nunca antes.
+  </p>
+
+  <p>
+    Es uno de los inventos más influyentes en la historia humana: cambió desde la guerra hasta el 
+    comercio, desde la agricultura hasta el turismo.
+  </p>
+
+  <h2>Audio del Alumno</h2>
+  <audio controls>
+    <source src="audios/motor_combustion.mp3" type="audio/mp3">
+  </audio>
+
+  <a class="regresar" href="galeria.html">← Regresar a la galería</a>
+
+</div>
+
+</body>
+</html>

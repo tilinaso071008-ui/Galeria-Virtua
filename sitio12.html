@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>13. Centrales Eléctricas</title>
+
+<style>
+  body {
+    margin: 0;
+    background: linear-gradient(140deg, #020d1c, #001428, #08345c);
+    background-size: 300% 300%;
+    animation: bgAnim 12s ease infinite;
+    font-family: 'Poppins', sans-serif;
+    color: #dcecff;
+  }
+
+  @keyframes bgAnim {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(10, 25, 50, 0.42);
+    border: 1px solid rgba(90, 170, 255, 0.35);
+    border-radius: 15px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 32px rgba(90, 170, 255, 0.32);
+    animation: fadeIn 1.4s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2.6rem;
+    color: #5ab5ff;
+    margin-bottom: 15px;
+  }
+
+  h2 {
+    color: #8fcfff;
+    margin-top: 25px;
+    font-size: 1.4rem;
+  }
+
+  img {
+    width: 90%;
+    display: block;
+    margin: 25px auto;
+    border-radius: 12px;
+    box-shadow: 0 0 30px rgba(110, 180, 255, 0.55);
+    transition: 0.3s ease;
+  }
+
+  img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 45px rgba(150, 210, 255, 0.7);
+  }
+
+  p {
+    font-size: 1.13rem;
+    line-height: 1.75;
+  }
+
+  audio {
+    width: 100%;
+    margin-top: 12px;
+  }
+
+  .regresar {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 22px;
+    color: #5ab5ff;
+    border: 2px solid #5ab5ff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+  }
+
+  .regresar:hover {
+    background: #5ab5ff;
+    color: #001020;
+    box-shadow: 0 0 18px #5ab5ff;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="contenedor">
+
+  <h1>13. Centrales Eléctricas</h1>
+
+  <img src="electricas.jpeg" alt="Primeras centrales eléctricas en la Revolución Industrial">
+
+  <h2>Fecha</h2>
+  <p><strong>1882</strong> — Primera central eléctrica comercial de Thomas Edison en Nueva York</p>
+
+  <h2>Explicación</h2>
+  <p>
+    Las primeras centrales eléctricas cambiaron para siempre la forma en que trabajamos, vivimos y nos 
+    comunicamos. Antes de ellas, las ciudades dependían de luz de gas, velas, leña o carbón. Pero con 
+    la llegada de la electricidad, la noche dejó de ser un límite para la actividad humana.
+  </p>
+
+  <p>
+    En 1882, <strong>Thomas Edison</strong> inauguró la primera central eléctrica comercial, 
+    conocida como la <strong>Estación Pearl Street</strong>. Esta planta generaba electricidad y la 
+    distribuía a hogares, fábricas y negocios a través de cables subterráneos, marcando el inicio de 
+    las redes eléctricas modernas.
+  </p>
+
+  <p>
+    Las centrales eléctricas permitieron que:  
+    • Las fábricas trabajaran 24/7 sin depender del vapor.  
+    • Las ciudades se iluminaran por completo.  
+    • Se inventaran nuevos aparatos eléctricos.  
+    • Los hogares tuvieran un acceso seguro a energía.  
+    • La economía se acelerara como nunca antes.
+  </p>
+
+  <p>
+    Este invento abrió la puerta a la electrificación global y se convirtió en la base del mundo 
+    industrial moderno.
+  </p>
+
+  <h2>Audio del Alumno</h2>
+  <audio controls>
+    <source src="audios/centrales_electricas.mp3" type="audio/mp3">
+  </audio>
+
+  <a class="regresar" href="galeria.html">← Regresar a la galería</a>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>9. Inventores Clave</title>
+
+<style>
+  body {
+    margin: 0;
+    background: linear-gradient(120deg, #020b18, #001226, #06203a);
+    background-size: 300% 300%;
+    animation: bgMove 12s ease infinite;
+    font-family: 'Poppins', sans-serif;
+    color: #d6e9ff;
+  }
+
+  @keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .contenedor {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(8, 20, 40, 0.35);
+    border: 1px solid rgba(80, 150, 255, 0.3);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 25px rgba(70, 140, 255, 0.3);
+    animation: fadeIn 1.4s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  h1 {
+    text-align: center;
+    font-size: 2.4rem;
+    color: #4da6ff;
+    margin-bottom: 15px;
+  }
+
+  h2 {
+    color: #82c4ff;
+    margin-top: 25px;
+    font-size: 1.4rem;
+  }
+
+  img {
+    width: 90%;
+    display: block;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(70, 140, 255, 0.4);
+    transition: 0.3s ease;
+  }
+
+  img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 0 40px rgba(100, 170, 255, 0.6);
+  }
+
+  p {
+    font-size: 1.1rem;
+    line-height: 1.7;
+  }
+
+  audio {
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .regresar {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 10px 20px;
+    color: #4da6ff;
+    border: 2px solid #4da6ff;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .regresar:hover {
+    background: #4da6ff;
+    color: #001020;
+    box-shadow: 0 0 15px #4da6ff;
+  }
+</style>
+
+</head>
+<body>
+
+<div class="contenedor">
+
+  <h1>9. Inventores Clave</h1>
+
+  <img src="acero.jpeg" alt="Inventores de la Revolución Industrial">
+
+  <h2>Fecha</h2>
+  <p><strong>Siglo XVIII – XIX</strong></p>
+
+  <h2>Explicación</h2>
+  <p>
+    La Revolución Industrial no habría existido sin las mentes que diseñaron las máquinas
+    que movieron al mundo. Estos inventores marcaron un antes y un después en la historia
+    tecnológica y económica del planeta.
+  </p>
+
+  <p>
+    <strong>James Watt</strong> perfeccionó la máquina de vapor, dándole eficiencia,
+    potencia y la capacidad de mover fábricas enteras.  
+    <strong>George Stephenson</strong> revolucionó el transporte con la locomotora,
+    permitiendo mover mercancías y personas a gran velocidad.  
+    <strong>Samuel Morse</strong> creó el telégrafo, el primer sistema de comunicación
+    instantánea a larga distancia.  
+    <strong>Richard Arkwright</strong> impulsó la mecanización textil con sus telares
+    automáticos, acelerando la producción de telas.
+  </p>
+
+  <p>
+    Cada uno de estos inventores transformó un área distinta: energía, transporte,
+    comunicaciones y manufactura. Juntos crearon el motor que impulsaría el cambio
+    más grande en la historia moderna.
+  </p>
+
+  <h2>Audio del Alumno</h2>
+  <audio controls>
+    <source src="audios/inventores_clave.mp3" type="audio/mp3">
+  </audio>
+
+  <a class="regresar" href="galeria.html">← Regresar a la galería</a>
+
+</div>
+
+</body>
+</html>
